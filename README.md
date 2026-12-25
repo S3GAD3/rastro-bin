@@ -1,3 +1,5 @@
+> **Proyecto archivado:** esta función está integrada en [RASTRO FININT](https://github.com/S3GAD3/rastro-finint).
+
 # RASTRO BIN
 
 **Consulta de prefijos BIN/IIN para la identificación del emisor de tarjetas bancarias.** Forma parte del kit RASTRO de investigación en fuentes abiertas.
@@ -50,3 +52,7 @@ El navegador envía el prefijo a los proveedores y, cuando corresponde, a los se
 ---
 
 Creado por **S3GAD3** · Kit RASTRO
+
+## Licencia
+
+MIT. Consulta [LICENSE](LICENSE).
